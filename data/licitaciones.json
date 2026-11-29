@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-28T15:51:39",
-  "total": 30,
+  "actualizado": "2026-11-29T15:53:48",
+  "total": 25,
   "licitaciones": [
     {
       "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20806844",
@@ -274,61 +274,6 @@
       "plazo": "",
       "cpv": "",
       "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eAmDGl2vzvs%2BnLj3vAg5A%3D%3D",
-      "fechaPublicacion": "2026-11-27",
-      "_kw": "transformación digital"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21017978",
-      "titulo": "El objeto de este contrato es el suministro de suscripción de licencias, servicio de soporte, mantenimiento y actualización del software de la plataforma de gestión de contenidos, Liferay DXP Enterprise Edition de tipo Sizing 1 o equivalente, para el Instituto de Crédito Oficial,\r\nEntidad Pública Empresarial.",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tqNnVCosT%2FVVkTabT%2FRM8A%3D%3D",
-      "fechaPublicacion": "2026-11-27",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20798049",
-      "titulo": "Contratación del servicio de acceso, soporte y mantenimiento de la aplicación web OMI 360 para los Servicios Deportivos Sanitarios de los Centros Deportivos Municipales del Ayuntamiento de Madrid",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2xLj0s1bCi07%2B9FIQYNjeQ%3D%3D",
-      "fechaPublicacion": "2026-11-27",
-      "_kw": "aplicación web"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20276546",
-      "titulo": "Servicio de vigilancia y seguridad del Centro de Interpretación Camarón de la Isla.",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0gZ5a%2BOAzo1LAIVZdUs8KA%3D%3D",
-      "fechaPublicacion": "2026-11-27",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19807125",
-      "titulo": "Servicio de realización de los trabajos completos de interpretación de lengua de signos de contenidos audiovisuales para la Corporació Audiovisual de la Comunitat Valenciana, S.A. (CACVSA)",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zE2O%2B3VxxzrI8aL3PRS10Q%3D%3D",
-      "fechaPublicacion": "2026-11-27",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20697717",
-      "titulo": "El objetivo principal del proyecto es conseguir la Transformación Digital en la Gestión de las Personas para los empleados municipales del Ayuntamiento de Vera.",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=G2mkhptZuoSdkQsA7ROvsg%3D%3D",
       "fechaPublicacion": "2026-11-27",
       "_kw": "transformación digital"
     }
