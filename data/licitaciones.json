@@ -1,7 +1,18 @@
 {
-  "actualizado": "2026-12-11T23:58:36",
-  "total": 18,
+  "actualizado": "2026-12-12T22:45:56",
+  "total": 16,
   "licitaciones": [
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21105491",
+      "titulo": "Suministro en modalidad CLOUD implantación y mantenimiento avanzado de una solución ERP de gestión integral de recursos humanos y nómina para la CNMV",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YUzExDiuyqPua%2Fi14w%2FPLA%3D%3D",
+      "fechaPublicacion": "2026-12-12",
+      "_kw": "ERP"
+    },
     {
       "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20788202",
       "titulo": "Contrato de suministro e implantación de software de planificación de recursos empresariales (ERP) y servicios de mantenimiento",
@@ -166,39 +177,6 @@
       "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u%2BRUtraKiZdrhBlEHQFSKA%3D%3D",
       "fechaPublicacion": "2026-12-11",
       "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21098294",
-      "titulo": "Servicio de traducción e interpretación de lenguas de origen en centros docentes sostenidos con fondos públicos de cantabria",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=P%2FcJ7KAWfS6TylGzYmBF9Q%3D%3D",
-      "fechaPublicacion": "2026-12-11",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19994904",
-      "titulo": "Trabajos de Coordinación en materia de Seguridad y Salud de los expedientes de carreteras del Servicio Territorial de Movilidad y Transformación Digital de Burgos. Año 2027.",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UDAfTZ%2Bgs%2F44NavIWzMcHA%3D%3D",
-      "fechaPublicacion": "2026-12-11",
-      "_kw": "transformación digital"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20098379",
-      "titulo": "Ejecución de las obras de reforma integral del Edificio CIE II, sede de la Agencia de Transformación Digital de Castilla-La Mancha, para su adecuación a uso de oficinas y mejora de la eficiencia energética.",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UVbRBe8yXv6Izo3LHNPGcQ%3D%3D",
-      "fechaPublicacion": "2026-12-11",
-      "_kw": "transformación digital"
     }
   ]
 }
