@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-12T22:45:56",
-  "total": 16,
+  "actualizado": "2026-12-13T22:19:57",
+  "total": 19,
   "licitaciones": [
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19337407",
+      "titulo": "Suministro de licencias LIFERAY Digital Experience Platform (DXP), en la modalidad de suscripción, para su aplicación en el desarrollo y adaptación del portal web del Consejo General del Poder Judicial.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UooEe5cs%2FOSFlFRHfEzEaw%3D%3D",
+      "fechaPublicacion": "2026-12-13",
+      "_kw": "portal web"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21107250",
+      "titulo": "Licenciamiento “Enterprise Agreement” y Servicio de soporte unificado para licencias y servicios Microsoft (2 Lotes)",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2B%2FkS3icgqhJJ8Trn0ZPzLw%3D%3D",
+      "fechaPublicacion": "2026-12-13",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19705343",
+      "titulo": "Diagnóstico de madurez digital y elaboración del Plan de Transformación Digital del INVIED O.A.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yb43zzWorNe5HQrHoP3G5A%3D%3D",
+      "fechaPublicacion": "2026-12-13",
+      "_kw": "transformación digital"
+    },
     {
       "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21105491",
       "titulo": "Suministro en modalidad CLOUD implantación y mantenimiento avanzado de una solución ERP de gestión integral de recursos humanos y nómina para la CNMV",
