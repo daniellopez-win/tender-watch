@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-24T14:31:45",
-  "total": 24,
+  "actualizado": "2026-12-25T14:22:42",
+  "total": 23,
   "licitaciones": [
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757586",
+      "titulo": "Contratación del suministro de energía eléctrica de los puntos de consumo de la Sociedad de Proyectos para la Transformación Digital, S.A. y del Complejo Ciudad de la Luz de Alicante, basado en el Acuerdo Marco 2/24 CC de Contratación Centralizada del Suministro de energía eléctrica.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5ZSqcas5Asu9Hd5zqvq9cg%3D%3D",
+      "fechaPublicacion": "2026-12-24",
+      "_kw": "transformación digital"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21075692",
+      "titulo": "redaccion y ejecucion del proyecto museologico y museografico, produccion, suministro, instalacion y puesta en funcionamiento del centro de interpretacion de las zonas aridas de fuerteventura",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RGVyLfurC91t5r0ngvMetA%3D%3D",
+      "fechaPublicacion": "2026-12-24",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767976",
+      "titulo": "Servicio de video interpretación en lengua de signos española en el Ministerio de Cultura",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p2NJaoJtKxOqb7rCcv76BA%3D%3D",
+      "fechaPublicacion": "2026-12-24",
+      "_kw": "ERP"
+    },
     {
       "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193243",
       "titulo": "Suministro, implantación y puesta en funcionamiento de KNOSYS Enterprise versión 6",
@@ -146,17 +179,6 @@
       "_kw": "transformación digital"
     },
     {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21075692",
-      "titulo": "redaccion y ejecucion del proyecto museologico y museografico, produccion, suministro, instalacion y puesta en funcionamiento del centro de interpretacion de las zonas aridas de fuerteventura",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RGVyLfurC91t5r0ngvMetA%3D%3D",
-      "fechaPublicacion": "2026-12-23",
-      "_kw": "ERP"
-    },
-    {
       "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17200397",
       "titulo": "Servicio de impartición de determinadas acciones formativas (Lote 1: Ofimática y digitales; Lote 2: Desarrollo web y programación; Lote 3: Aplicaciones y herramientas de diseño gráfico; Lote 4: Aplicaciones de edificación y modelado; Lote 5: Igualdad de oportunidades entre mujeres y hombres y Lote 6: Redes sociales) para el personal laboral de Madrid Destino",
       "organismo": "",
@@ -230,39 +252,6 @@
       "plazo": "",
       "cpv": "",
       "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DTXcsRbmMRKFlFRHfEzEaw%3D%3D",
-      "fechaPublicacion": "2026-12-23",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19773074",
-      "titulo": "Servicios especializados para la transformación digital de la oferta programática del Servicio Nacional del Adulto Mayor de Chile, con énfasis en el análisis, rediseño, estandarización y digitalización de procesos de negocio críticos del Servicio.",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p8Cf27DqddMaF6cS8TCh%2FA%3D%3D",
-      "fechaPublicacion": "2026-12-23",
-      "_kw": "transformación digital"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20934321",
-      "titulo": "Ejecución del centro de interpretación en San Pablo de los Montes (Toledo)",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6jQAHzfojjX10HRJw8TEnQ%3D%3D",
-      "fechaPublicacion": "2026-12-23",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193792",
-      "titulo": "Acuerdo marco para el suministro de vestuario para la jefatura del cuerpo de bomberos del Ayuntamiento de Madrid (11 lotes)",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JA09sV4DotHL1rX3q%2FMAPA%3D%3D",
       "fechaPublicacion": "2026-12-23",
       "_kw": "ERP"
     }
