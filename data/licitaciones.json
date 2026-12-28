@@ -1,5 +1,215 @@
 {
-  "actualizado": "2026-12-27T14:00:38",
-  "total": 0,
-  "licitaciones": []
+  "actualizado": "2026-12-28T17:20:01",
+  "total": 19,
+  "licitaciones": [
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20757586",
+      "titulo": "Contratación del suministro de energía eléctrica de los puntos de consumo de la Sociedad de Proyectos para la Transformación Digital, S.A. y del Complejo Ciudad de la Luz de Alicante, basado en el Acuerdo Marco 2/24 CC de Contratación Centralizada del Suministro de energía eléctrica.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5ZSqcas5Asu9Hd5zqvq9cg%3D%3D",
+      "fechaPublicacion": "2026-12-24",
+      "_kw": "transformación digital"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21075692",
+      "titulo": "redaccion y ejecucion del proyecto museologico y museografico, produccion, suministro, instalacion y puesta en funcionamiento del centro de interpretacion de las zonas aridas de fuerteventura",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RGVyLfurC91t5r0ngvMetA%3D%3D",
+      "fechaPublicacion": "2026-12-24",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20767976",
+      "titulo": "Servicio de video interpretación en lengua de signos española en el Ministerio de Cultura",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p2NJaoJtKxOqb7rCcv76BA%3D%3D",
+      "fechaPublicacion": "2026-12-24",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193243",
+      "titulo": "Suministro, implantación y puesta en funcionamiento de KNOSYS Enterprise versión 6",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uu68KoyHGJoadbH3CysQuQ%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16196611",
+      "titulo": "Establecimiento de un Acuerdo Marco para la contratación de los servicios de traducción e interpretación entre el español y cualquier otro idioma o entre idiomas que no sean español para la Fundación Internacional y para Iberoamérica de Administración y Políticas Públicas en cualquier formato, escrito u oral, ya sea éste simultáneo o a través de locuciones grabadas o vídeos.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HNEZGtnHYIm9Hd5zqvq9cg%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21193271",
+      "titulo": "Suministro de licencias Small Utility Enterprise Agreement (SUEA) 2024-2026 que corresponden a las licencias del sistema de información geográfica utilizado en EMAYA",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4hQdZbzJv6CIzo3LHNPGcQ%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20807010",
+      "titulo": "Suministro de vestuario laboral destinado al cuerpo de Agentes del Medio Natural de la Junta de Extremadura",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4BO2eh7kEmE3vLk2DU2Ddg%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19965468",
+      "titulo": "Suministro de vehículos escala para la Jefatura del Cuerpo de Bomberos del  Ayuntamiento  De Madrid (2 Lotes).",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ez3X2MX36HbzAq95uGTrDQ%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20836892",
+      "titulo": "Suministro de prendas de uniformidad y complementos y calzado para el cuerpo de la Policía Local del Ayuntamiento de Quart de Poblet",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u%2F80iP0v9nWTylGzYmBF9Q%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20982992",
+      "titulo": "Obras de ejecución de \"Proyecto para la adecuación de edificio municipal para centro de interpretación del olivar y del aceite sito en la Avenida San Antonio Abad 65 de Zaidín II\" con Anexo 2 Presupuesto actualizado",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kjOCvNd4YiWopEMYCmrbmw%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008888",
+      "titulo": "Licencia TeamViewer Transformación Digital",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5vtdnCi4uUbL1rX3q%2FMAPA%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "transformación digital"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20434845",
+      "titulo": "Suministro de correo electrónico corporativo y las herramientas colaborativas: Microsoft Word, Excel, Powerpoint, One Note, Outlook, Exchange, Teams, One Drive y Sharepoint o equivalentes/similares (compatibles al 100%).",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iKS8vfwdvAAS7pcxhTeWOg%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19879739",
+      "titulo": "Mantenimiento y Soporte Técnico del portal Web",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=K7%2BHhGup%2BkwaF6cS8TCh%2FA%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "portal web"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20935620",
+      "titulo": "UT2 Servicio de asistencia ante averías y emergencias, y del mantenimiento correctivo, en el centro de interpretación (centro de visitantes) del Parque Nacional Marítimo-Terrestre del Archipiélago de Cabrera.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EBlsUrB5G0WS81gZFETWmA%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19813967",
+      "titulo": "Contratacion del diseño, modelado y suministro de solería artesanal y artistica para la reforma y puesta en valor de Villa Argentina como Centro de Interpretación del vuelo transoceánico del Plus Ultra, T.M. de Palos de la Frontera.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9JvBSd1SZAI4NavIWzMcHA%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21179757",
+      "titulo": "Suministro de licencias adobe para el Ayuntamiento de Alcalá de Henares dentro del plan de modernización y transformación digital del Ayuntamiento de Alcalá de Henares.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WmiMcQUKzHNJ8Trn0ZPzLw%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "transformación digital"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/17200397",
+      "titulo": "Servicio de impartición de determinadas acciones formativas (Lote 1: Ofimática y digitales; Lote 2: Desarrollo web y programación; Lote 3: Aplicaciones y herramientas de diseño gráfico; Lote 4: Aplicaciones de edificación y modelado; Lote 5: Igualdad de oportunidades entre mujeres y hombres y Lote 6: Redes sociales) para el personal laboral de Madrid Destino",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9jNv90uqD1t%2FR5QFTlaM4A%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "desarrollo web"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20698312",
+      "titulo": "Contrato de servicio de mantenimiento de motosierras, motodiscos y material dieléctrico de la Jefatura del Cuerpo de Bomberos del Ayuntamiento de Madrid 2 lotes",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=esSs%2BhuEXPuP%2Bo96UAV7cQ%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21008317",
+      "titulo": "Suministro de licencias de la herramienta de documentación online Confluence para la Delegación de Transformación Digital del Ayuntamiento de Córdoba",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5NyzW4UAAockJPJS%2BPS9vg%3D%3D",
+      "fechaPublicacion": "2026-12-23",
+      "_kw": "transformación digital"
+    }
+  ]
 }
