@@ -1,7 +1,73 @@
 {
-  "actualizado": "2026-12-31T14:57:14",
+  "actualizado": "2027-01-01T15:26:28",
   "total": 19,
   "licitaciones": [
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20481251",
+      "titulo": "Contratación de la suscripción de licencias de la herramienta Zoho Desk Enterprise para FRATERNIDAD-MUPRESPA.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ORLd%2Bkcb8g5q1DdmE7eaXg%3D%3D",
+      "fechaPublicacion": "2026-12-31",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20621410",
+      "titulo": "Suministro correspondiente a la suscripción y el mantenimiento de una solución de archivado de correo electrónico con Enterprise Vault",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AoBljJWKnicZDGvgaZEVxQ%3D%3D",
+      "fechaPublicacion": "2026-12-31",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241525",
+      "titulo": "TA AB/Adquisición de taquillas metálicas de doble cuerpo para la Dirección de Acuartelamiento del Ejército",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fR5nDOG%2FvJGHCIsjvJ3rhQ%3D%3D",
+      "fechaPublicacion": "2026-12-31",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20480503",
+      "titulo": "Sistema informático para la gestión integral de los recursos humanos, control horario y confección de la nómina de la Diputación Provincial y entidades dependientes",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SO%2F%2Bsi8L0oKdkQsA7ROvsg%3D%3D",
+      "fechaPublicacion": "2026-12-31",
+      "_kw": "sistema informático"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20068227",
+      "titulo": "Suministro de vestuario y equipos de seguridad con destino a empleados públicos del cuerpo de agentes medioambientales y de las categorías y escalas de guardas del medio natural y guardas rurales",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aU9JIOFcse7pxJFXpLZ%2B2A%3D%3D",
+      "fechaPublicacion": "2026-12-31",
+      "_kw": "ERP"
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21241564",
+      "titulo": "Contrato de interpretación artística para los actos de la programación festiva municipal de fin de año y reyes comprendidos entre el 01 y el 05 de enero de 2027.",
+      "organismo": "",
+      "importe": "",
+      "plazo": "",
+      "cpv": "",
+      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sbMXmUH5k%2FWsNfRW6APEDw%3D%3D",
+      "fechaPublicacion": "2026-12-30",
+      "_kw": "ERP"
+    },
     {
       "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20983261",
       "titulo": "Contrato de servicios por procedimiento abierto simplificado sumario  para el servicio de implementación digital de la red de rutas de Corullón: aplicación móvil, audioguía, web, vídeos y plan de comunicación (INFRARED CORULLÓN. A4)",
@@ -142,72 +208,6 @@
       "plazo": "",
       "cpv": "",
       "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HpMt4rU2jHAIYE3ZiZ%2BxmQ%3D%3D",
-      "fechaPublicacion": "2026-12-30",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21211790",
-      "titulo": "Servicio de interpretación simultánea telefónica para los Centros Penitenciarios y Centros de Inserción Social dependientes de la Secretaría General de Instituciones Penitenciarias",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=44mBJ%2FP1JrceC9GJQOEBkQ%3D%3D",
-      "fechaPublicacion": "2026-12-30",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21232973",
-      "titulo": "Servicio de soporte Unified Enterprise (antiguo servicio Premier) de servicios de soporte técnico, preventivos y correctivos, para la correcta operación y explotación de los productos y tecnología Microsoft de la AEAT.",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LngYVLlX60aS81gZFETWmA%3D%3D",
-      "fechaPublicacion": "2026-12-30",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21154269",
-      "titulo": "Servicios externos para la ejecución de las actuaciones incluidas en el proyecto aprobado por Resolución de la Dirección General de Digitalización Regional de la Consejería de Economía, Empleo y Transformación Digital (Junta de Extremadura) relativa a las Ayudas para entidades locales de menos de 20.000 habitantes destinadas al desarrollo de pueblos inteligentes.",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ck9QegbRnUo7%2B9FIQYNjeQ%3D%3D",
-      "fechaPublicacion": "2026-12-30",
-      "_kw": "transformación digital"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/19404154",
-      "titulo": "Servicio de Agencia de Viajes para el Cuerpo General de la Policía Canaria y Unidades administrativas de laDirección General de Seguridad,",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Px85ITqqj7mHCIsjvJ3rhQ%3D%3D",
-      "fechaPublicacion": "2026-12-30",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20611880",
-      "titulo": "Suministro de vehículos de apoyo operativo, contendores y remolques para la Jefatura del Cuerpo de Bomberos del Ayuntamiento de Madrid 4 lotes",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5Hmr8%2FaGdcbCfVQHDepjGQ%3D%3D",
-      "fechaPublicacion": "2026-12-30",
-      "_kw": "ERP"
-    },
-    {
-      "id": "https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/20864016",
-      "titulo": "Implantación de un Sistema de Videovigilancia para Seguridad Ciudadana y apoyo a las Fuerzas y Cuerpos de Seguridad del Estado competentes en Municipios de la provincia de Ciudad Real",
-      "organismo": "",
-      "importe": "",
-      "plazo": "",
-      "cpv": "",
-      "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YP1D5oh6JVWGCFcHcNGIlQ%3D%3D",
       "fechaPublicacion": "2026-12-30",
       "_kw": "ERP"
     }
